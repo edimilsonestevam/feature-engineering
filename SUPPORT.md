@@ -6,6 +6,7 @@
 2. **Desenvolvimento de um novo modelo de Credit Scoring:** construção de um modelo preditivo para apoiar a análise de risco e a tomada de decisão antes da concessão de cartões de crédito aos solicitantes.
 3. **Engenharia de Características (Feature Engineering):** aprimoramento do Dataset por meio da aplicação de boas práticas de engenharia de características, visando melhorar a qualidade e a capacidade preditiva das variáveis.
 4. **Definição da variável alvo (Target):** utilização exclusivamente das solicitações de cartões de crédito aprovadas, classificando os clientes conforme seu histórico de pagamento no primeiro ano após a contratação:
+
    | Variável            | Classificação | Regra                                                                     |
    | -------------------- | --------------- | ------------------------------------------------------------------------- |
    | ROTULO_ALVO_MAU = 1  | Bad             | Cliente apresentou atraso superior a 60 dias nos primeiros 12 meses.      |
