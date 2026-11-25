@@ -18,4 +18,4 @@
 
 ---
 
-Nota: como o modelo será treinado apenas com solicitações aprovadas, existe o problema conhecido como Reject Inference. O modelo aprende com o comportamento de pagamento dos clientes anteriormente aprovados, mas não conhece o comportamento dos solicitantes que foram rejeitados. Isso deve ser considerado ao avaliar sua capacidade de generalização.
+**Nota:** como o modelo será treinado apenas com solicitações aprovadas, existe o problema conhecido como Reject Inference. O modelo aprende com o comportamento de pagamento dos clientes anteriormente aprovados, mas não conhece o comportamento dos solicitantes que foram rejeitados. Isso deve ser considerado ao avaliar sua capacidade de generalização.
