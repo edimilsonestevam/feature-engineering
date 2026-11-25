@@ -12,7 +12,7 @@
 5. **Pré-processamento dos dados (Data Preprocessing):** tratamento de valores ausentes (Data Imputation), normalização e padronização, codificação de variáveis categóricas (Encoding), seleção de características (Feature Selection) e tratamento de possíveis inconsistências.
 6. **Treinamento dos modelos de classificação:** implementação e avaliação de algoritmos de Aprendizado de Máquina, como Regressão Logística (Logistic Regression) e Random Forest para identificar e prever o risco de inadimplência dos solicitantes.
 7. **Divisão do Dataset (Train/Test Split):** separação dos dados em conjuntos de treinamento e teste, utilizando uma forma aleatória (random_state ou random_seed) para garantir a reprodutibilidade dos experimentos.
-8. **Avaliação de desempenho:** utilização de métricas como Accuracy, Precision, Recall, F1-Score, ROC-AUC e Matriz de Confusão (Confusion Matrix).
+8. **Avaliação de desempenho:** utilização de métricas como Acurácia, Precisão, Recall, F1-Score, ROC-AUC e Matriz de Confusão.
 9. **Tratamento do desbalanceamento das classes:** análise da distribuição entre bons e maus pagadores, quando necessário, aplicação de técnicas como SMOTE ou ajuste de pesos das classes (class_weight).
 10. **Definição do limiar de classificação (Classification Threshold):** estabelecimento de um limiar adequado para equilibrar a identificação de maus pagadores e a aprovação de clientes com baixo risco de inadimplência.
 
