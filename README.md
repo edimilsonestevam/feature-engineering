@@ -27,7 +27,7 @@ A apresentação deverá conter não apenas o **resultado final obtido** e uma *
 
 **Jupyter Notebook**
 
-O notebook deverá estar bem organizado com seções claras e textos que facilitem a compreensãoi da análise e decisões tomadas e que permita a obtenção do resultado final a partir do dataset disponibilizado.
+O notebook deverá estar bem organizado com seções claras e textos que facilitem a compreensão da análise e decisões tomadas e que permita a obtenção do resultado final a partir do dataset disponibilizado.
 
 **Importante:** parte significativa da avaliação do resultado será feita com a execução do notebook. Desta forma é importante que todas as células executem corretamente e que os resultados sejam integralmente reprodutíveis.
 
